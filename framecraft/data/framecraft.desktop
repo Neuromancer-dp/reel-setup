@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Files
+GenericName=File Manager
+Comment=Framecraft file manager
+Exec=@HOME@/.local/bin/frame %U
+Icon=framecraft
+Terminal=false
+Categories=System;FileTools;FileManager;
+Keywords=folder;explorer;framecraft;files;
+MimeType=inode/directory;
+StartupWMClass=framecraft

@@ -1,0 +1,8 @@
+// niri + Reel. The shell itself lives in ~/.config/quickshell/reel
+// The old DankMaterialShell setup is saved in ~/backups/niri-dms-20261222
+
+include "base.kdl"
+include "binds.kdl"
+include optional=true "generated/settings.kdl" // written by the Settings window
+include optional=true "generated/colors.kdl"   // written when the wallpaper changes
+include "startup.kdl"

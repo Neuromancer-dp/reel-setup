@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Quick note
+GenericName=Notes
+Comment=Framecraft quick notes, saved as markdown in Documents/Notes
+Exec=@HOME@/.local/bin/frame --note
+Icon=framecraft
+Terminal=false
+Categories=Utility;TextEditor;
+Keywords=note;notes;memo;todo;framecraft;
+StartupWMClass=framecraft

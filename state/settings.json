@@ -1,0 +1,110 @@
+{
+ "anime": false,
+ "animeChibi": true,
+ "animeColour": "sakura",
+ "animeEars": true,
+ "animeFont": true,
+ "animeOutfit": "senbon",
+ "animePetals": false,
+ "animeText": true,
+ "autohide": true,
+ "buddy": true,
+ "center": "never",
+ "clock24": true,
+ "clockFace": "cookie",
+ "colWidth": 0.5,
+ "corner": 20,
+ "dnd": false,
+ "dwt": false,
+ "effect": "petals",
+ "followMouse": false,
+ "gaps": 10,
+ "glass": 0.64,
+ "greeting": true,
+ "headFont": "Quicksand",
+ "hideDelay": 450,
+ "idleDim": 150,
+ "idleLock": 300,
+ "idleOff": 450,
+ "idleSleep": 600,
+ "kbLayout": "us",
+ "look": "rose",
+ "lookBase": {
+  "corner": 16,
+  "glass": 0.62
+ },
+ "lyrics": true,
+ "lyricsShift": 0,
+ "mode": "dark",
+ "motion": 1,
+ "mouseFlat": true,
+ "mouseSpeed": 0,
+ "musicDock": true,
+ "myLooks": [],
+ "myPalettes": [],
+ "natural": true,
+ "night": "auto",
+ "nightFrom": 1200,
+ "nightTemp": 4000,
+ "nightTo": 420,
+ "numlock": true,
+ "padFlat": true,
+ "padScroll": 1,
+ "padSpeed": 0,
+ "photoEvery": 30,
+ "photoShape": "flower",
+ "repeatDelay": 600,
+ "repeatRate": 25,
+ "ring": 2,
+ "safeOnly": true,
+ "scheme": "scheme-vibrant",
+ "shadows": true,
+ "shape": 1.25,
+ "showDate": true,
+ "showEmpty": true,
+ "showPhone": true,
+ "tap": true,
+ "theme": "rose-pine",
+ "themeAccent": -1,
+ "tidyTray": true,
+ "tint": 45,
+ "toastLeft": false,
+ "toastSecs": 6,
+ "wallpaperDir": "@HOME@/Pictures/Wallpapers",
+ "widgets": {
+  "Battery": {
+   "on": true,
+   "x": 0.9375,
+   "y": 0.65
+  },
+  "Clock": {
+   "on": false
+  },
+  "Lyrics": {
+   "on": true
+  },
+  "Mascot": {
+   "on": true,
+   "s": 0.75,
+   "x": 0.8333333333333334,
+   "y": 0.6416666666666667
+  },
+  "Photo": {
+   "on": false
+  },
+  "System": {
+   "on": true
+  },
+  "Wave": {
+   "on": false,
+   "x": 0.3802083333333333,
+   "y": 0.675
+  },
+  "Year": {
+   "on": false,
+   "s": 0.75,
+   "x": 0.8697916666666666,
+   "y": 0.65
+  }
+ }
+}

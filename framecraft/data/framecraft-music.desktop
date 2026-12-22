@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Music
+GenericName=Music Player
+Comment=Framecraft music player; keeps playing when its window is closed
+Exec=@HOME@/.local/bin/frame --music
+Icon=framecraft
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+Keywords=music;songs;albums;player;framecraft;
+StartupWMClass=framecraft

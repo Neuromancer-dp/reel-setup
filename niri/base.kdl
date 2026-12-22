@@ -1,0 +1,127 @@
+// Input, displays, gaps, corners and shadows are set in the Settings window
+// (Super+I), which writes generated/settings.kdl
+
+cursor {
+    xcursor-theme "miku-cursor-linux"
+    xcursor-size 24
+    hide-when-typing
+    hide-after-inactive-ms 8000
+}
+
+layout {
+    background-color "transparent"
+    always-center-single-column
+
+    preset-column-widths {
+        proportion 0.33333
+        proportion 0.5
+        proportion 0.66667
+        proportion 1.0
+    }
+
+    border {
+        off
+    }
+    tab-indicator {
+        width 4
+        gap 6
+        corner-radius 4
+    }
+}
+
+prefer-no-csd
+screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
+
+hotkey-overlay {
+    skip-at-startup
+}
+
+environment {
+    XDG_CURRENT_DESKTOP "niri"
+    ELECTRON_OZONE_PLATFORM_HINT "auto"
+    NIXOS_OZONE_WL "1"
+}
+
+gestures {
+    hot-corners {
+        off
+    }
+}
+
+overview {
+    zoom 0.5
+    workspace-shadow {
+        softness 40
+        spread 6
+        color "#00000060"
+    }
+}
+
+animations {
+    workspace-switch {
+        spring damping-ratio=0.85 stiffness=600 epsilon=0.0001
+    }
+    horizontal-view-movement {
+        spring damping-ratio=0.85 stiffness=600 epsilon=0.0001
+    }
+    window-movement {
+        spring damping-ratio=0.75 stiffness=600 epsilon=0.0001
+    }
+    window-resize {
+        spring damping-ratio=0.9 stiffness=700 epsilon=0.0001
+    }
+    window-open {
+        duration-ms 220
+        curve "ease-out-expo"
+    }
+    window-close {
+        duration-ms 140
+        curve "ease-out-quad"
+    }
+    overview-open-close {
+        spring damping-ratio=0.85 stiffness=650 epsilon=0.0001
+    }
+}
+
+window-rule {
+    draw-border-with-background false
+}
+
+// Framecraft quick notes float as a small card
+window-rule {
+    match app-id="^framecraft$" title="^Quick note"
+    open-floating true
+    default-column-width { fixed 440; }
+    default-window-height { fixed 460; }
+}
+
+window-rule {
+    match app-id="^kitty$"
+    match app-id="^framecraft$"
+    match app-id="^org.quickshell$"
+    background-effect {
+        blur true
+    }
+}
+
+window-rule {
+    match app-id="^pavucontrol$"
+    match app-id="pavucontrol"
+    match app-id="^nm-connection-editor$"
+    match app-id="blueman"
+    match app-id="^org.quickshell$"
+    match app-id="^com.gabm.satty$"
+    match title="^Picture.in.[Pp]icture$"
+    open-floating true
+}
+
+// The wallpaper behind the workspaces in the overview
+layer-rule {
+    match namespace="^reel-overview$"
+    place-within-backdrop true
+}
+
+debug {
+    // lets the shell focus a window when you click its notification
+    honor-xdg-activation-with-invalid-serial
+}

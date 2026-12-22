@@ -1,0 +1,49 @@
+// Written by Reel's Settings window. Change things there, or put your own in config.kdl.
+input {
+    keyboard {
+        xkb {
+            layout "us"
+        }
+        repeat-delay 600
+        repeat-rate 25
+        numlock
+    }
+    touchpad {
+        tap
+        natural-scroll
+        accel-profile "flat"
+        accel-speed 0.0
+        scroll-factor 1.0
+    }
+    mouse {
+        accel-profile "flat"
+        accel-speed 0.0
+    }
+    warp-mouse-to-focus
+    workspace-auto-back-and-forth
+}
+layout {
+    gaps 10
+    center-focused-column "never"
+    default-column-width { proportion 0.5; }
+    focus-ring {
+        width 2
+    }
+    shadow {
+        on
+        softness 28
+        spread 2
+        offset x=0 y=8
+        color "#00000059"
+    }
+}
+window-rule {
+    geometry-corner-radius 20
+    clip-to-geometry true
+}
+animations {
+    slowdown 1.0
+}
+output "eDP-1" {
+    scale 1.0
+}

@@ -1,0 +1,6 @@
+// Programs started with the session
+spawn-at-startup "qs" "-c" "reel"
+spawn-at-startup "wl-paste" "--type" "text" "--watch" "cliphist" "store"
+spawn-at-startup "wl-paste" "--type" "image" "--watch" "cliphist" "store"
+spawn-at-startup "hypridle" "-c" "@HOME@/.config/niri/generated/hypridle.conf"
+spawn-at-startup "/usr/lib/polkit-kde-authentication-agent-1"

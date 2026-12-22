@@ -1,0 +1,17 @@
+// Written by Reel from the wallpaper
+layout {
+    focus-ring {
+        active-gradient from="#ebbcba" to="#c4a7e7" angle=45
+        inactive-color "#494756"
+    }
+    tab-indicator {
+        active-color "#ebbcba"
+        inactive-color "#494756"
+    }
+    insert-hint {
+        color "#ebbcba80"
+    }
+}
+overview {
+    backdrop-color "#12111a"
+}

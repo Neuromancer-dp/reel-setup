@@ -1,0 +1,11 @@
+[SddmGreeterTheme]
+Name=Reel
+Description=The Reel desktop's sign-in screen
+Author=bingus
+License=personal
+Type=sddm-theme
+Version=1.0
+MainScript=Main.qml
+ConfigFile=theme.conf
+Screenshot=assets/background.jpg
+QtVersion=6
